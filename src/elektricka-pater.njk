@@ -42,6 +42,17 @@ description: "Od 13. 12. 2026 jezdí na linkách U1, U3, U32, U51 a U54 RegioJet
     {%- endfor %}
     </ul>
 
+    <table class="pater-table offices">
+      <caption class="sr-only">Pokladny RegioJetu a otevírací doba</caption>
+      <thead><tr><th>Stanice</th><th>Přepážek ve špičce</th><th>Po–Pá</th><th>So</th><th>Ne</th></tr></thead>
+      <tbody>
+      {%- for o in pater.officeTable %}
+        <tr><td>{{ o.station }}</td><td data-l="Přepážek ve špičce: ">{{ o.counters }}</td><td data-l="Po–Pá ">{{ o.wd }}</td><td data-l="So ">{{ o.sa }}</td><td data-l="Ne ">{{ o.su }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    <p>Zdroj: {{ srcs(pater.officeTableSrc) }}</p>
+
     <h2>Jízdenky a tarif</h2>
     <ul class="pater-list">
     {%- for t in pater.tickets %}

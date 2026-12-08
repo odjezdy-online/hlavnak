@@ -437,6 +437,7 @@ html[data-look="pid"] { background: #000; color-scheme: dark; }
 /* /elektricka-pater/: tables, status labels, countdown, FAQ */
 .pater-table { width: 100%; }
 .pater-table th, .pater-table td { text-align: left; vertical-align: top; }
+.pater-table.offices td { white-space: nowrap; }
 .pater-table.lines th:first-child, .pater-table.lines td:first-child { white-space: nowrap; }
 .pater-list, .pater-src { padding-left: 0; list-style: none; }
 .pater-list li, .pater-src li { margin: 0 0 .6em; }
@@ -461,6 +462,8 @@ html[data-look="pid"] { background: #000; color-scheme: dark; }
 [data-look="pid"] .faq { border-top: 1px solid #444; padding: 8px 0; }
 [data-look="pid"] .faq summary { font-weight: 600; color: #fff; }
 @media (max-width: 719px) {
+  .pater-table.offices td[data-l]::before { content: attr(data-l); opacity: .7; }
+  .pater-table.offices td:first-child { font-weight: 600; }
   .pater-table, .pater-table tbody, .pater-table tr, .pater-table td { display: block; width: 100%; }
   .pater-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   [data-look="pid"] .pater-table td { border-top: 0; padding: 4px 10px; }

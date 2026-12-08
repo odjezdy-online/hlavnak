@@ -135,21 +135,21 @@
   "offices": [
     {
       "status": "ok",
-      "text": "Podle kraje má RegioJet připravenou obsluhu prodejních míst (stav k listopadu 2026).",
+      "text": "Pokladny RegioJetu na Elektrické páteři a jejich otevírací doba podle přílohy č. 2 smlouvy s Ústeckým krajem (ve znění dodatku č. 1 z 22. 10. 2026) jsou v tabulce níže. Časy jsou podle smlouvy orientační a mohou se lišit o ±15 minut podle jízdního řádu. O Vánocích a Novém roce je dopravce smí upravit a pokladnu výjimečně uzavřít, pokud ji nemůže obsadit.",
       "src": [
-        "kraj-rj"
+        "rs-pater-d1"
       ]
     },
     {
-      "status": "plan",
-      "text": "Plán z roku 2024: pokladny RegioJetu mají na nádražích většinou vystřídat pokladny Českých drah. Ve špičce 3 přepážky v Děčíně a Ústí nad Labem, po 2 v Chomutově, Mostě a Teplicích, dále pokladny například v Bílině, Proboštově a Povrlech. Na všech pokladnách má jít koupit jízdenky pro celou síť DÚK. Jde o starší plán, ne o potvrzený seznam.",
+      "status": "ok",
+      "text": "Na pokladnách má jít koupit celý sortiment jízdenek podle smluvních tarifů (DÚK), vystavit průkaz na slevu, nabít elektronickou peněženku Dopravní karty DÚK, vyhledat spojení po ČR a Evropě a získat potvrzení o zpoždění. Platit jde hotově v Kč i eurech, kartou nebo z Dopravní karty DÚK. Čekárna má být otevřená aspoň po dobu otevření pokladny.",
       "src": [
-        "denik-2024"
+        "rs-pater-d1"
       ]
     },
     {
       "status": "wait",
-      "text": "Konečný seznam pokladen, jejich otevírací doba a které pokladny Českých drah končí: zeptali jsme se RegioJetu a čekáme na odpověď.",
+      "text": "Které pokladny Českých drah končí, a zda půjde na pokladnách RegioJetu koupit jízdenky jiných dopravců (například na R15): zeptali jsme se a čekáme na odpověď.",
       "src": []
     }
   ],
@@ -169,13 +169,15 @@
       ]
     },
     {
-      "status": "wait",
-      "text": "Slevy z ČD In Karta (IN 25, IN 50, IN 100) ve vlacích RegioJetu na těchto linkách neplatí.",
-      "src": []
+      "status": "ok",
+      "text": "Ve vlaku má být vždy aspoň jeden člen doprovodu, který prodává a kontroluje jízdenky. Platit u něj jde hotově v Kč i eurech (bankovky i mince), kartou nebo z Dopravní karty DÚK. Přirážka za nákup ve vlaku jen tehdy, když ji tarif DÚK dovolí.",
+      "src": [
+        "rs-pater-d1"
+      ]
     },
     {
       "status": "wait",
-      "text": "Prodej jízdenek jiných dopravců (například na R15 Českých drah), místenek a OneTicket na pokladnách RegioJetu: čekáme na odpověď RegioJetu.",
+      "text": "Slevy z ČD In Karta (IN 25, IN 50, IN 100) ve vlacích RegioJetu na těchto linkách neplatí.",
       "src": []
     }
   ],
@@ -199,7 +201,7 @@
   ],
   "contracts": [
     {
-      "text": "Smlouva o Elektrické páteři je v registru smluv vedená s RegioJet a.s. Její dodatek č. 1 z 22. 10. 2026 (počítadla cestujících a defibrilátory) má hodnotu 22 916 150 Kč bez DPH.",
+      "text": "Smlouva o Elektrické páteři (č. 24/SML1057/SoVS/DS z 11. 3. 2024) je v registru smluv vedená s RegioJet a.s. Dodatek č. 1 z 22. 10. 2026 přidává do všech 23 jednotek automatické sčítání cestujících (21 421 150 Kč včetně financování) a jeden defibrilátor na jednotku (1 495 000 Kč), celkem 22 916 150 Kč bez DPH.",
       "src": [
         "rs-pater-d1"
       ]
@@ -222,20 +224,111 @@
       "url": "https://www.kr-ustecky.cz/regiojet-dokoncuje-pripravy-na-prosincove-prevzeti-paternich-linek",
       "n": 2
     },
-    "denik-2024": {
-      "title": "Děčínský deník: Konec Honeckerovy pomsty. Ústecký kraj podepsal smlouvu s RegioJetem (2024)",
-      "url": "https://decinsky.denik.cz/zpravy_region/konec-honeckerovy-pomsty-ustecky-kraj-podepsal-smlouvu-s-regiojetem-20240315.html",
-      "n": 3
-    },
     "rs-pater-d1": {
-      "title": "Registr smluv: Elektrická páteř, dodatek č. 1",
+      "title": "Registr smluv: Elektrická páteř, dodatek č. 1 (s přílohou č. 2, standardy kvality a pokladny)",
       "url": "https://smlouvy.gov.cz/smlouva/40082613",
-      "n": 4
+      "n": 3
     },
     "rs-u5-d19": {
       "title": "Registr smluv: smlouva na linky U5, U7, U13, dodatek č. 19",
       "url": "https://smlouvy.gov.cz/smlouva/40686182",
-      "n": 5
+      "n": 4
     }
-  }
+  },
+  "officeTable": [
+    {
+      "station": "Bílina",
+      "counters": 1,
+      "wd": "05:00–20:40",
+      "sa": "06:05–20:40",
+      "su": "06:05–20:40"
+    },
+    {
+      "station": "Děčín hl. n.",
+      "counters": 3,
+      "wd": "04:10–20:45",
+      "sa": "04:10–20:45",
+      "su": "04:10–20:45"
+    },
+    {
+      "station": "Chomutov",
+      "counters": 2,
+      "wd": "05:15–21:40",
+      "sa": "06:10–21:40",
+      "su": "06:10–21:40"
+    },
+    {
+      "station": "Chomutov město",
+      "counters": 1,
+      "wd": "05:10–18:45",
+      "sa": "06:00–18:45",
+      "su": "06:00–18:45"
+    },
+    {
+      "station": "Jirkov zastávka",
+      "counters": 1,
+      "wd": "05:30–19:15",
+      "sa": "05:30–19:15",
+      "su": "05:30–19:15"
+    },
+    {
+      "station": "Litoměřice město",
+      "counters": 1,
+      "wd": "05:10–18:30",
+      "sa": "06:15–18:30",
+      "su": "06:15–18:30"
+    },
+    {
+      "station": "Mělník",
+      "counters": 1,
+      "wd": "04:55–17:10",
+      "sa": "06:45–15:10",
+      "su": "08:45–17:10"
+    },
+    {
+      "station": "Most",
+      "counters": 2,
+      "wd": "04:00–21:05",
+      "sa": "04:50–21:05",
+      "su": "04:50–21:05"
+    },
+    {
+      "station": "Povrly",
+      "counters": 1,
+      "wd": "06:00–15:15",
+      "sa": "zavřeno",
+      "su": "zavřeno"
+    },
+    {
+      "station": "Proboštov",
+      "counters": 1,
+      "wd": "06:00–15:15",
+      "sa": "zavřeno",
+      "su": "zavřeno"
+    },
+    {
+      "station": "Teplice v Čechách",
+      "counters": 2,
+      "wd": "04:15–21:30",
+      "sa": "05:00–21:40",
+      "su": "05:00–21:40"
+    },
+    {
+      "station": "Ústí nad Labem hl. n.",
+      "counters": 3,
+      "wd": "04:30–22:05",
+      "sa": "04:30–22:05",
+      "su": "04:30–22:05"
+    },
+    {
+      "station": "Ústí nad Labem západ",
+      "counters": 1,
+      "wd": "04:45–16:05",
+      "sa": "05:45–16:05",
+      "su": "05:45–16:05"
+    }
+  ],
+  "officeTableSrc": [
+    "rs-pater-d1"
+  ]
 }
