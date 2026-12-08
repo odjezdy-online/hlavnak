@@ -1,0 +1,241 @@
+{
+  "_comment": "Data for /elektricka-pater/. Every fact carries a source id from 'sources'; 'checked' is the date it was last confirmed. status: 'ok' = verified, 'wait' = waiting for an official answer, 'plan' = an older plan, not confirmed.",
+  "start": "2026-12-13T00:00:00+01:00",
+  "checked": "8. 12. 2026",
+  "lines": [
+    {
+      "line": "U1",
+      "route": "Děčín – Ústí nad Labem – Most – Kadaň",
+      "change": "Přibudou nebo se prodlouží některé ranní a večerní spoje.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "line": "U3",
+      "route": "Ústí nad Labem – Teplice – Litvínov",
+      "change": "Ve všední dny interval 30 minut mezi Teplicemi a Litvínovem.",
+      "src": [
+        "kraj-dec",
+        "kraj-rj"
+      ]
+    },
+    {
+      "line": "U32",
+      "route": "Ústí nad Labem – Litoměřice – Lysá nad Labem",
+      "change": "Posílení spojů, nízkopodlažní vlaky.",
+      "src": [
+        "kraj-dec",
+        "kraj-rj"
+      ]
+    },
+    {
+      "line": "U51",
+      "route": "",
+      "change": "Posílení spojů, nízkopodlažní vlaky.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "line": "U54",
+      "route": "",
+      "change": "",
+      "src": [
+        "kraj-dec"
+      ]
+    }
+  ],
+  "other": [
+    {
+      "what": "U7 Děčín – Ústí nad Labem (pravý břeh Labe)",
+      "change": "Linka se ruší. Autobusová linka 450 dostane ve všední dny tři páry spojů navíc.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "U11",
+      "change": "Nový večerní spoj Litoměřice – Lovosice.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "U12",
+      "change": "Posílený ranní vlak.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "U14",
+      "change": "Omezení vybraných spojů.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "U16",
+      "change": "Regionovy nahradí jednotky Pesa Elf.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "U28",
+      "change": "Nový školní spoj Mikulášovice – Rumburk.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "T3 Zubrnický motoráček, T5 Podřipský motoráček",
+      "change": "Noví dopravci (kraj je nejmenuje). Na T5 se počítá s motorovým vozem Stadler.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "T11 Kozí dráha",
+      "change": "Mění se dopravce, jezdit budou jednotky Desiro.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "T1 Kamenický motoráček",
+      "change": "Od 13. 12. o víkendech do České Kamenice.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "T6 Doupovská dráha",
+      "change": "Kvůli uzavření mostu přes Ohři končí v zastávce Poláky, návaznost na autobus 415.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "T7 Vejprtská horská dráha",
+      "change": "Zimní provoz od 23. 12. 2026 do 3. 1. 2027.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "what": "T10 Lužickohorský rychlík",
+      "change": "V nové sezoně do Ústeckého kraje nepojede.",
+      "src": [
+        "kraj-dec"
+      ]
+    }
+  ],
+  "offices": [
+    {
+      "status": "ok",
+      "text": "Podle kraje má RegioJet připravenou obsluhu prodejních míst (stav k listopadu 2026).",
+      "src": [
+        "kraj-rj"
+      ]
+    },
+    {
+      "status": "plan",
+      "text": "Plán z roku 2024: pokladny RegioJetu mají na nádražích většinou vystřídat pokladny Českých drah. Ve špičce 3 přepážky v Děčíně a Ústí nad Labem, po 2 v Chomutově, Mostě a Teplicích, dále pokladny například v Bílině, Proboštově a Povrlech. Na všech pokladnách má jít koupit jízdenky pro celou síť DÚK. Jde o starší plán, ne o potvrzený seznam.",
+      "src": [
+        "denik-2024"
+      ]
+    },
+    {
+      "status": "wait",
+      "text": "Konečný seznam pokladen, jejich otevírací doba a které pokladny Českých drah končí: zeptali jsme se RegioJetu a čekáme na odpověď.",
+      "src": []
+    }
+  ],
+  "tickets": [
+    {
+      "status": "ok",
+      "text": "Jízdné DÚK zdraží od 1. 1. 2027 v průměru o 4,9 %. Jízdenky z aplikací DÚKapka, IDOS a Můj vlak se v lednu zdražovat nebudou.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "status": "ok",
+      "text": "V DÚKapce lze k novým vlakům koupit první třídu včetně místenky.",
+      "src": [
+        "kraj-dec"
+      ]
+    },
+    {
+      "status": "wait",
+      "text": "Slevy z ČD In Karta (IN 25, IN 50, IN 100) ve vlacích RegioJetu na těchto linkách neplatí.",
+      "src": []
+    },
+    {
+      "status": "wait",
+      "text": "Prodej jízdenek jiných dopravců (například na R15 Českých drah), místenek a OneTicket na pokladnách RegioJetu: čekáme na odpověď RegioJetu.",
+      "src": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Odcházejí České dráhy z Ústeckého kraje?",
+      "a": "Ne. Končí na pěti linkách Elektrické páteře (U1, U3, U32, U51, U54). Na dalších regionálních linkách a s rychlíky jezdí dál."
+    },
+    {
+      "q": "Kdy přesně se to mění?",
+      "a": "S novým jízdním řádem v neděli 13. prosince 2026. Do soboty 12. prosince platí dosavadní jízdní řád."
+    },
+    {
+      "q": "Platí v nových vlacích jízdenky DÚK?",
+      "a": "Linky jsou součástí Dopravy Ústeckého kraje, platí tedy tarif DÚK. Podrobnosti o dalších jízdenkách doplníme podle odpovědi RegioJetu."
+    },
+    {
+      "q": "Jaké vlaky budou jezdit?",
+      "a": "23 nových nízkopodlažních elektrických jednotek Škoda Group v zelených barvách DÚK, s klimatizací, Wi-Fi, zásuvkami a USB, první třídou, tichým oddílem, místem pro kola a kočárky a defibrilátorem. Na U1 jezdí první z nich už od července."
+    }
+  ],
+  "contracts": [
+    {
+      "text": "Smlouva o Elektrické páteři je v registru smluv vedená s RegioJet a.s. Její dodatek č. 1 z 22. 10. 2026 (počítadla cestujících a defibrilátory) má hodnotu 22 916 150 Kč bez DPH.",
+      "src": [
+        "rs-pater-d1"
+      ]
+    },
+    {
+      "text": "Linky U5, U7 a U13 už od roku 2019 provozuje RegioJet ÚK podle smlouvy z 19. 12. 2018. Dodatek č. 19 z 8. 12. 2026 upravuje jejich výkony od 13. 12. 2026.",
+      "src": [
+        "rs-u5-d19"
+      ]
+    }
+  ],
+  "sources": {
+    "kraj-dec": {
+      "title": "Ústecký kraj: DÚK od prosince: nové vlaky, nový dopravce a změny jízdních řádů",
+      "url": "https://www.kr-ustecky.cz/duk-od-prosince-nove-vlaky-novy-dopravce-a-zmeny-jizdnich-radu",
+      "n": 1
+    },
+    "kraj-rj": {
+      "title": "Ústecký kraj: RegioJet dokončuje přípravy na prosincové převzetí páteřních linek",
+      "url": "https://www.kr-ustecky.cz/regiojet-dokoncuje-pripravy-na-prosincove-prevzeti-paternich-linek",
+      "n": 2
+    },
+    "denik-2024": {
+      "title": "Děčínský deník: Konec Honeckerovy pomsty. Ústecký kraj podepsal smlouvu s RegioJetem (2024)",
+      "url": "https://decinsky.denik.cz/zpravy_region/konec-honeckerovy-pomsty-ustecky-kraj-podepsal-smlouvu-s-regiojetem-20240315.html",
+      "n": 3
+    },
+    "rs-pater-d1": {
+      "title": "Registr smluv: Elektrická páteř, dodatek č. 1",
+      "url": "https://smlouvy.gov.cz/smlouva/40082613",
+      "n": 4
+    },
+    "rs-u5-d19": {
+      "title": "Registr smluv: smlouva na linky U5, U7, U13, dodatek č. 19",
+      "url": "https://smlouvy.gov.cz/smlouva/40686182",
+      "n": 5
+    }
+  }
+}

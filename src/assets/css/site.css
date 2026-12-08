@@ -433,3 +433,38 @@ html[data-look="pid"] { background: #000; color-scheme: dark; }
 [data-look="pid"] .spec-pidnote { color: #bbb; padding: 0 clamp(12px, 3vw, 20px); }
 [data-look="pid"] .spec-names { padding: 0 clamp(12px, 3vw, 20px); }
 [data-look="pid"] .spec-names .pk-pid { font-size: 1.4em; min-width: 1.6em; text-align: center; }
+
+/* /elektricka-pater/: tables, status labels, countdown, FAQ */
+.pater-table { width: 100%; }
+.pater-table th, .pater-table td { text-align: left; vertical-align: top; }
+.pater-table.lines th:first-child, .pater-table.lines td:first-child { white-space: nowrap; }
+.pater-list, .pater-src { padding-left: 0; list-style: none; }
+.pater-list li, .pater-src li { margin: 0 0 .6em; }
+.src { font-size: .8em; white-space: nowrap; }
+.st { display: inline-block; font-size: .75em; padding: 0 .35em; margin-right: .3em; white-space: nowrap; }
+.faq summary { cursor: pointer; }
+[data-look="buse"] .pater-table th { color: var(--dim); font-weight: normal; }
+[data-look="buse"] .pater-table th, [data-look="buse"] .pater-table td { padding: 3px 18px 9px 0; }
+[data-look="buse"] .st { font-size: inherit; padding: 0; }
+[data-look="buse"] .st-ok { color: var(--amber); } [data-look="buse"] .st-plan { color: var(--white); } [data-look="buse"] .st-wait { color: var(--red); }
+[data-look="buse"] .src { font-size: inherit; color: var(--dim); }
+[data-look="buse"] .countdown { color: var(--white); margin: 6px 0 12px; }
+[data-look="buse"] .faq summary { color: var(--white); }
+[data-look="pid"] .pater-table { border-collapse: collapse; }
+[data-look="pid"] .pater-table th { background: #5f5f5f; color: #fff; font-weight: 600; }
+[data-look="pid"] .pater-table th, [data-look="pid"] .pater-table td { padding: 6px 10px; border-top: 1px solid #444; }
+[data-look="pid"] .pater-table tbody tr:nth-child(odd) { background: #2b2b2b; }
+[data-look="pid"] .st { border-radius: 3px; font-weight: 600; color: #111; }
+[data-look="pid"] .st-ok { background: #7ed957; } [data-look="pid"] .st-plan { background: #ffd21f; } [data-look="pid"] .st-wait { background: #ff8a7a; }
+[data-look="pid"] .src { color: #9a9a9a; }
+[data-look="pid"] .countdown { font-size: 20px; font-weight: 600; color: #ffd21f; background: #000; margin: 0; padding: 10px clamp(12px, 3vw, 20px); }
+[data-look="pid"] .faq { border-top: 1px solid #444; padding: 8px 0; }
+[data-look="pid"] .faq summary { font-weight: 600; color: #fff; }
+@media (max-width: 719px) {
+  .pater-table, .pater-table tbody, .pater-table tr, .pater-table td { display: block; width: 100%; }
+  .pater-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  [data-look="pid"] .pater-table td { border-top: 0; padding: 4px 10px; }
+  [data-look="pid"] .pater-table tr { border-top: 1px solid #444; padding: 6px 0; }
+  [data-look="buse"] .pater-table tr { padding-bottom: 12px; }
+  [data-look="buse"] .pater-table td { padding: 0; }
+}
