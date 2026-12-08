@@ -175,7 +175,7 @@ for (const def of defs) {
       tg['<'] = draw(true); tg['>'] = draw(false);
     }
     // More ASCII codes are pictograms in the text faces ('%' ČD logo, '$' a logo, '\\' plane, '`' "Praha,",
-    // '~' a vehicle) or empty ('@'). Draw the real characters so "50 %" and e-mail addresses read right;
+    // '~' a vehicle, '[' ']' metro arrows) or empty ('@'). Draw the real characters so "50 %" and e-mail addresses read right;
     // the pictograms stay at U+E000+code (<logocd>, <praha>, <pikto-small-36> …).
     const SYNTH = { // 7 rows (cap height), thin strokes; bold and big variants are derived below
       '%': [5, ['11001', '11010', '00010', '00100', '01000', '01011', '10011']],
@@ -186,6 +186,8 @@ for (const def of defs) {
       '\\': [4, ['1000', '1000', '0100', '0100', '0010', '0010', '0001']],
       '`': [2, ['10', '01', '00', '00', '00', '00', '00']],
       '~': [5, ['00000', '00000', '01001', '10110', '00000', '00000', '00000']],
+      '[': [3, ['111', '100', '100', '100', '100', '100', '111']],
+      ']': [3, ['111', '001', '001', '001', '001', '001', '111']],
     };
     const capTop = { small: 2, normal: 2, big: 3 }[def.text];
     if (capTop !== undefined) for (const [ch, [w0, bits]] of Object.entries(SYNTH)) {

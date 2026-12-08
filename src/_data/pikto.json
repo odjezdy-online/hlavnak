@@ -181,7 +181,7 @@
     255
    ],
    "letters": true,
-   "kb": 4.9
+   "kb": 4.8
   },
   {
    "id": "normal",
@@ -2109,7 +2109,7 @@
     255
    ],
    "letters": true,
-   "kb": 4.2
+   "kb": 4.3
   },
   {
    "id": "ostrava-0",
@@ -2655,7 +2655,7 @@
     175
    ],
    "letters": true,
-   "kb": 3.6
+   "kb": 3.7
   },
   {
    "id": "ostrava-4",
@@ -2778,7 +2778,7 @@
    ],
    "pict": [],
    "letters": true,
-   "kb": 3.6
+   "kb": 3.7
   },
   {
    "id": "ostrava-5",
@@ -2913,7 +2913,7 @@
    ],
    "pict": [],
    "letters": true,
-   "kb": 3.9
+   "kb": 4
   },
   {
    "id": "ostrava-6",
@@ -3359,7 +3359,7 @@
     178
    ],
    "letters": true,
-   "kb": 3.9
+   "kb": 4
   },
   {
    "id": "ostrava-10",
@@ -3747,7 +3747,7 @@
     255
    ],
    "letters": true,
-   "kb": 4
+   "kb": 3.9
   },
   {
    "id": "brno-bok-1",
@@ -4556,7 +4556,7 @@
     251
    ],
    "letters": true,
-   "kb": 3.7
+   "kb": 3.6
   },
   {
    "id": "brno-bok-6",
@@ -5087,7 +5087,7 @@
     251
    ],
    "letters": true,
-   "kb": 3.8
+   "kb": 3.7
   },
   {
    "id": "brno-bok-10",
@@ -5143,7 +5143,7 @@
     251
    ],
    "letters": true,
-   "kb": 2.4
+   "kb": 2.3
   },
   {
    "id": "brno-bok-11",
@@ -5294,7 +5294,7 @@
     251
    ],
    "letters": false,
-   "kb": 1.2
+   "kb": 1.1
   },
   {
    "id": "brno-bok-14",
@@ -5965,7 +5965,7 @@
     255
    ],
    "letters": true,
-   "kb": 4.1
+   "kb": 4.2
   },
   {
    "id": "brno-cel-3",
@@ -7411,7 +7411,7 @@
     252
    ],
    "letters": true,
-   "kb": 3.7
+   "kb": 3.8
   },
   {
    "id": "kosice1-0",
@@ -7548,7 +7548,7 @@
    ],
    "pict": [],
    "letters": true,
-   "kb": 3.1
+   "kb": 3.2
   },
   {
    "id": "kosice1-1",
@@ -8106,7 +8106,7 @@
     175
    ],
    "letters": true,
-   "kb": 4
+   "kb": 3.9
   },
   {
    "id": "kosice1-5",
@@ -8242,7 +8242,7 @@
    ],
    "pict": [],
    "letters": true,
-   "kb": 3.8
+   "kb": 3.7
   },
   {
    "id": "kosice1-6",
@@ -8875,7 +8875,7 @@
    ],
    "pict": [],
    "letters": true,
-   "kb": 3.2
+   "kb": 3.1
   },
   {
    "id": "kosice2-1",
@@ -10067,7 +10067,7 @@
     254
    ],
    "letters": true,
-   "kb": 5.3
+   "kb": 5.2
   },
   {
    "id": "kosice3-8",
@@ -10211,7 +10211,7 @@
     254
    ],
    "letters": true,
-   "kb": 4.9
+   "kb": 4.8
   },
   {
    "id": "kosice3-11",
