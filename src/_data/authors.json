@@ -2,11 +2,28 @@
   {
     "name": "mxnticek",
     "username": "mxnticek",
-    "robots": "noindex, follow"
+    "robots": "noindex, follow",
+    "bio": "Stavím odjezdové tabule a nástroje kolem dopravních dat: Odjezdy OS, LCD panely do OMSI a tenhle web. Píšu o dopravě v Ústeckém kraji, uzavírkách a MHD, občas i o věcech kolem.",
+    "links": [
+      {
+        "label": "Osobní web mxnticek.eu",
+        "url": "https://mxnticek.eu/"
+      },
+      {
+        "label": "Odjezdy OS na GitHubu",
+        "url": "https://github.com/odjezdy-online/odjezdy-system"
+      },
+      {
+        "label": "Projekty",
+        "url": "/projekty/"
+      }
+    ]
   },
   {
     "name": "Affiliates",
     "username": "pits-ad-mxnticek",
-    "robots": "noindex, follow"
+    "robots": "noindex, follow",
+    "bio": "Příspěvky s affiliate odkazy. Za nákup přes ně může web dostat provizi, cena se kvůli tomu nemění.",
+    "links": []
   }
 ]

@@ -9,6 +9,7 @@ boardTitle: "PŘÍSPĚVEK"
   <dl class="post-meta">
     {% if categories and categories.length %}<div><dt>Rubrika</dt><dd>{% for c in categories %}<a class="chip {{ c | codeClass }}" href="/tags/{{ c | catSlug }}/">{% if c == "Uzavírky" %}{% warn %}{% endif %}{{ c }}</a>{% endfor %}</dd></div>{% endif %}
     {% if lines and lines.length %}<div><dt>Linky</dt><dd>{% for n in lines %}{% linka n %}{% endfor %}</dd></div>{% endif %}
+    {% set au = authors | authorOf(author) %}{% if au %}<div><dt>Autor</dt><dd><a href="/authors/{{ au.username }}/">{{ au.name }}</a></dd></div>{% endif %}
     <div><dt>Vydáno</dt><dd class="when"><time datetime="{{ page.date | isoDate }}">{{ page.date | csDate }}</time></dd></div>
     <div><dt>Čtení</dt><dd>{{ content | readMin }} min</dd></div>
   </dl>

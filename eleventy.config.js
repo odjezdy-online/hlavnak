@@ -46,6 +46,7 @@ export default function (cfg) {
   cfg.addFilter('isClosure', (cats) => (cats || []).some((c) => CLOSURE.has(c)));
   cfg.addFilter('inCategory', (posts, name) => posts.filter((p) => (p.data.categories || []).includes(name)));
   cfg.addFilter('withCounts', (list, posts) => (list || []).map((c) => ({ ...c, n: posts.filter((p) => (p.data.categories || []).includes(c.name)).length })).filter((c) => c.n).sort((a, b) => b.n - a.n));
+  cfg.addFilter('authorOf', (list, user) => (list || []).find((a) => a.username === user));
   cfg.addFilter('byAuthor', (posts, user) => posts.filter((p) => p.data.author === user));
   cfg.addFilter('readMin', (html) => Math.max(1, Math.round(stripHtml(html).split(/\s+/).filter(Boolean).length / 200)));
   cfg.addFilter('excerpt', (html, n = 180) => { const t = stripHtml(html).replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n).replace(/\s\S*$/, '') + '…' : t; });

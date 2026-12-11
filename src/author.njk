@@ -13,4 +13,15 @@ eleventyComputed:
 ---
 <h1 class="list-title">{{ who.name }}</h1>
 {% set list = collections.listed | byAuthor(who.username) %}
-{% if list.length %}{% include "post-list.njk" %}{% else %}<p class="list-desc">Zatím žádné příspěvky.</p>{% endif %}
+{% if who.bio %}<p class="list-desc">{{ who.bio }}</p>{% endif %}
+{% if list.length %}
+<dl class="post-meta">
+  <div><dt>Příspěvků</dt><dd>{{ list.length }}</dd></div>
+  <div><dt>První</dt><dd>{{ (list | last).date | csDate }}</dd></div>
+  <div><dt>Poslední</dt><dd>{{ (list | first).date | csDate }}</dd></div>
+  {% set cats = categoryList | withCounts(list) %}
+  {% if cats.length %}<div><dt>Rubriky</dt><dd>{% for c in cats %}<a class="chip {{ c.name | codeClass }}" href="/tags/{{ c.slug }}/">{{ c.name }} ({{ c.n }})</a>{% endfor %}</dd></div>{% endif %}
+  {% if who.links and who.links.length %}<div><dt>Odkazy</dt><dd>{% for l in who.links %}<a href="{{ l.url }}"{% if l.url[0] != "/" %} rel="noopener"{% endif %}>{{ l.label }}</a>{% endfor %}</dd></div>{% endif %}
+</dl>
+{% include "post-list.njk" %}
+{% else %}<p class="list-desc">Zatím žádné příspěvky.</p>{% endif %}
