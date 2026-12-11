@@ -18,18 +18,22 @@ Ostatní projekty, například aplikace na app.odjezdy.online nebo Euroklíč Ma
 
 ## Jaké údaje shromažďujeme
 
-Na tomto webu se nijak neregistrujete ani nepřihlašujete a nevyplňujete tu žádné formuláře. Nepoužíváme Google Analytics ani žádnou jinou analytiku. Web zobrazuje reklamy reklamní sítě Adcash, viz část Služby třetích stran.
+Na tomto webu se nijak neregistrujete ani nepřihlašujete a nevyplňujete tu žádné formuláře. Nepoužíváme Google Analytics ani žádnou jinou analytiku. Web zobrazuje reklamy reklamní sítě Adcash, ale jen když s tím souhlasíte, viz část Reklamy a souhlas.
 
 ## Cookies a úložiště prohlížeče
 
-Tento web sám cookies nenastavuje, ale reklamní síť Adcash (viz níže) může ve vašem prohlížeči ukládat vlastní cookies a podobné identifikátory. Do úložiště vašeho prohlížeče (localStorage) si ukládá jen jednu věc: zvolený vzhled webu (BUSE nebo PID tablo), aby vám zůstal i při další návštěvě. Tato hodnota se nikam neodesílá a smažete ji vymazáním dat stránky v prohlížeči.
+Tento web sám cookies nenastavuje. Do úložiště vašeho prohlížeče (localStorage) si ukládá dvě věci: zvolený vzhled webu (BUSE nebo PID tablo) a vaši volbu ohledně reklam (ano, nebo ne), aby vám zůstaly i při další návštěvě. Tyto hodnoty se nikam neodesílají a smažete je vymazáním dat stránky v prohlížeči. Cookies může ukládat jen reklamní síť Adcash, a to teprve po vašem souhlasu.
+
+## Reklamy a souhlas
+
+Při první návštěvě se dole zobrazí lišta s volbou **Přijmout reklamy** nebo **Odmítnout**. Dokud nepřijmete, nenačte se skript Adcash a nenastaví se žádné reklamní cookies. Pokud odmítnete, reklamy se nenačtou ani příště. Volbu můžete kdykoli změnit odkazem **Nastavení reklam** v patičce každé stránky. Když souhlas odvoláte, reklamy se přestanou načítat. Cookies, které už Adcash uložil, smažete v nastavení prohlížeče.
 
 ## Služby třetích stran
 
 Při načtení stránky se váš prohlížeč připojuje i k těmto službám. Každá z nich tak vidí vaši IP adresu a údaje o prohlížeči, jako u každé návštěvy webu:
 
 - **Cloudflare**: hosting tohoto webu (Cloudflare Pages). Cloudflare zpracovává technické údaje o požadavcích, aby web doručil a chránil ho před útoky.
-- **Adcash**: reklamní síť, od 11. 12. 2026. Při načtení stránky se z acscdn.com stáhne její skript a zobrazí reklamy. Adcash a jeho partneři mohou používat cookies a zpracovávat vaši IP adresu, údaje o prohlížeči a zařízení, aby reklamy zobrazili a vyhodnotili. Podrobnosti jsou v [zásadách Adcash](https://adcash.com/legal/). Reklamy půjde zablokovat běžným blokovačem reklam.
+- **Adcash**: reklamní síť, od 11. 12. 2026, jen po vašem souhlasu. Po přijetí reklam se z acscdn.com stáhne její skript a zobrazí reklamy. Adcash a jeho partneři mohou používat cookies a zpracovávat vaši IP adresu, údaje o prohlížeči a zařízení, aby reklamy zobrazili a vyhodnotili. Podrobnosti jsou v [zásadách Adcash](https://adcash.com/legal/). Reklamy půjde zablokovat běžným blokovačem reklam.
 - **Google Fonts**: načítá písmo Fira Sans pro vzhled PID tablo.
 - **donos.mxnticek.eu**: můj vlastní server, ze kterého se načítá seznam podporovatelů v patičce.
 - **Obrázky a vložený obsah v příspěvcích**: některé příspěvky zobrazují obrázky nebo vložené prvky z jiných webů (například image.cyn.cz, mapy.com nebo stránky dopravců a úřadů). Ty se načítají přímo z těchto webů.
@@ -58,7 +62,7 @@ Osobní údaje mohou být sdíleny s třetími stranami pouze v souladu s právn
 
 ## Změny v zásadách
 
-Vyhrazujeme si právo občas aktualizovat tyto zásady ochrany osobních údajů. Jakékoliv změny budou zveřejněny na této stránce. Poslední změna: 11. 12. 2026 (přidány reklamy Adcash). Předtím 21. 11. 2026 (přechod na nový web bez reklam a analytiky).
+Vyhrazujeme si právo občas aktualizovat tyto zásady ochrany osobních údajů. Jakékoliv změny budou zveřejněny na této stránce. Poslední změna: 11. 12. 2026 (přidány reklamy Adcash se souhlasem návštěvníka). Předtím 21. 11. 2026 (přechod na nový web bez reklam a analytiky).
 
 ## Kontaktní informace
 

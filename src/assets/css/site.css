@@ -471,3 +471,19 @@ html[data-look="pid"] { background: #000; color-scheme: dark; }
   [data-look="buse"] .pater-table tr { padding-bottom: 12px; }
   [data-look="buse"] .pater-table td { padding: 0; }
 }
+
+/* ads consent banner (consent.js) */
+.linkbtn { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 12px clamp(12px, 3vw, 24px); max-height: 60vh; overflow: auto; }
+.consent p { margin: 0; flex: 1 1 420px; }
+.consent-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.consent a { color: inherit; }
+[data-look="buse"] .consent { background: #000; border-top: 3px solid var(--amber); color: var(--amber); font: 30px/24px "BUSE Small", monospace; }
+[data-look="buse"] .consent button { font: 30px/24px "BUSE Small", monospace; color: var(--amber); background: none; border: 3px solid var(--amber); padding: 6px 12px; min-height: 44px; cursor: pointer; }
+[data-look="buse"] .consent button:hover, [data-look="buse"] .consent button:focus-visible { color: var(--white); border-color: var(--white); }
+[data-look="buse"] .linkbtn { font: inherit; color: var(--dim); }
+[data-look="buse"] .linkbtn:hover { color: var(--amber); }
+[data-look="pid"] .consent { background: #1c1c1c; border-top: 1px solid #555; color: #eee; font: 14px/1.45 "Fira Sans", system-ui, sans-serif; box-shadow: 0 -4px 16px rgba(0,0,0,.5); }
+[data-look="pid"] .consent button { font: 600 14px "Fira Sans", system-ui, sans-serif; border-radius: 4px; border: 1px solid #333; background: #fff; color: #111; padding: 9px 16px; min-height: 40px; cursor: pointer; }
+[data-look="pid"] .consent button[data-ads="no"] { background: #3a3a3a; color: #eee; border-color: #666; }
+[data-look="pid"] .consent button:active { transform: scale(.97); }

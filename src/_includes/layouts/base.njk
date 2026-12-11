@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% if site.thirdParty.adcashZone %}<script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
-<script type="text/javascript">aclib.runAutoTag({ zoneId: '{{ site.thirdParty.adcashZone }}' });</script>{% endif %}
 <title>{% if metaTitle or title %}{{ metaTitle or title }} - {% endif %}{{ site.name }}</title>
 <meta name="description" content="{{ description or lead or site.description }}">
 {% if robots %}<meta name="robots" content="{{ robots }}">
@@ -63,7 +61,7 @@ if(document.documentElement.dataset.look==='buse'){['{{ '/assets/fonts/buse-smal
       <button type="button" data-switch="buse" aria-pressed="true">BUSE</button>
       <button type="button" data-switch="pid" aria-pressed="false">PID tablo</button>
     </div>
-    <ul class="foot-nav">{% for item in site.footerNav %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}</ul>
+    <ul class="foot-nav">{% for item in site.footerNav %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}{% if site.thirdParty.adcashZone %}<li><button type="button" class="linkbtn" data-consent-open>Nastavení reklam</button></li>{% endif %}</ul>
     <div class="ticker" aria-hidden="true"><span>{{ site.ticker }} · </span><span>{{ site.ticker }} · </span></div>
   </footer>
 </div>
@@ -73,5 +71,6 @@ if(document.documentElement.dataset.look==='buse'){['{{ '/assets/fonts/buse-smal
   <form method="dialog"><button>Zavřít</button></form>
 </dialog>
 <script src="{{ '/assets/js/site.js' | v }}" defer></script>
+{% if site.thirdParty.adcashZone %}<script src="{{ '/assets/js/consent.js' | v }}" data-adcash="{{ site.thirdParty.adcashZone }}" defer></script>{% endif %}
 </body>
 </html>
