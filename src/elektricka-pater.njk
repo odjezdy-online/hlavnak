@@ -60,15 +60,19 @@ description: "Od 13. 12. 2026 jezdí na linkách U1, U3, U32, U51 a U54 RegioJet
     {%- endfor %}
     </ul>
 
-    <h2>Další změny od 13. prosince</h2>
+    <h2>Změny na železnici v Ústeckém kraji</h2>
+    <p>{{ pater.network.intro.text }} {{ srcs(pater.network.intro.src) }}</p>
+    {%- for g in pater.network.groups %}
+    <h3>{{ g.title }}</h3>
     <table class="pater-table">
       <thead><tr><th>Linka</th><th>Změna</th></tr></thead>
       <tbody>
-      {%- for o in pater.other %}
+      {%- for o in g.items %}
         <tr><td>{{ o.what }}</td><td>{{ o.change }} {{ srcs(o.src) }}</td></tr>
       {%- endfor %}
       </tbody>
     </table>
+    {%- endfor %}
 
     <h2>Co říkají smlouvy</h2>
     <ul class="pater-list">

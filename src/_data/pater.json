@@ -50,93 +50,6 @@
       ]
     }
   ],
-  "other": [
-    {
-      "what": "U7 Děčín – Ústí nad Labem (pravý břeh Labe)",
-      "change": "Linka se ruší. Autobusová linka 450 dostane ve všední dny tři páry spojů navíc.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "U11",
-      "change": "Nový večerní spoj Litoměřice – Lovosice.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "U12",
-      "change": "Posílený ranní vlak.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "U14",
-      "change": "Omezení vybraných spojů.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "U16 Kadaň-Prunéřov – Kadaň",
-      "change": "Nově jezdí RegioJet ÚK (místo Českých drah), Regionovy nahradí jednotky Pesa Elf.",
-      "src": [
-        "kraj-dec",
-        "bilek"
-      ]
-    },
-    {
-      "what": "U28",
-      "change": "Nový školní spoj Mikulášovice – Rumburk.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "T3 Zubrnický motoráček, T5 Podřipský motoráček",
-      "change": "Noví dopravci (kraj je nejmenuje). Na T5 se počítá s motorovým vozem Stadler.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "T11 Kozí dráha",
-      "change": "Mění se dopravce, jezdit budou jednotky Desiro.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "T1 Kamenický motoráček",
-      "change": "Od 13. 12. o víkendech do České Kamenice.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "T6 Doupovská dráha",
-      "change": "Kvůli uzavření mostu přes Ohři končí v zastávce Poláky, návaznost na autobus 415.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "T7 Vejprtská horská dráha",
-      "change": "Zimní provoz od 23. 12. 2026 do 3. 1. 2027.",
-      "src": [
-        "kraj-dec"
-      ]
-    },
-    {
-      "what": "T10 Lužickohorský rychlík",
-      "change": "V nové sezoně do Ústeckého kraje nepojede.",
-      "src": [
-        "kraj-dec"
-      ]
-    }
-  ],
   "offices": [
     {
       "status": "ok",
@@ -345,5 +258,242 @@
   ],
   "officeTableSrc": [
     "rs-pater-d1"
-  ]
+  ],
+  "network": {
+    "intro": {
+      "text": "V regionální železniční dopravě v kraji bude od 13. prosince jezdit deset dopravců: České dráhy, RegioJet, RegioJet ÚK, ARRIVA vlaky, AŽD Praha, Die Länderbahn CZ, Die Länderbahn GmbH DLB, GW Train Regio, KŽC Doprava a Railway Capital. Tarif DÚK platí u všech. Českým drahám klesne objem regionální dopravy v kraji zhruba ze šesti na 3,2 milionu vlakokilometrů ročně.",
+      "src": [
+        "bilek"
+      ]
+    },
+    "groups": [
+      {
+        "title": "Mění se dopravce",
+        "items": [
+          {
+            "what": "U1, U3, U32, U51",
+            "change": "Místo Českých drah RegioJet na 15 let (do prosince 2041), viz tabulka výše.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "U32 posilové spoje",
+            "change": "Ústí nad Labem západ – Litoměřice město, některé dál do Štětí: RegioJet ÚK. Na trati 072 se proto v jízdním řádu střídají dopravci RegioJet a RegioJet ÚK.",
+            "src": [
+              "bilek"
+            ]
+          },
+          {
+            "what": "U54",
+            "change": "Vložené spoje RegioJet, další spoje České dráhy a RegioJet ÚK.",
+            "src": [
+              "bilek",
+              "sz-kjr"
+            ]
+          },
+          {
+            "what": "U16 Kadaň-Prunéřov – Kadaň",
+            "change": "Místo Českých drah RegioJet ÚK, Regionovy nahradí jednotky Pesa Elf.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "T3 Zubrnický motoráček",
+            "change": "Místo MBM rail GW Train Regio. Ústí nad Labem-Střekov – Velké Březno – Zubrnice, o víkendech a svátcích 26. 3. – 31. 10. 2027, dál s historickými vozidly spolku Zubrnická museální železnice.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "T5 Podřipský motoráček",
+            "change": "Místo KŽC Doprava České dráhy s motorovými vozy Stadler (řada 841).",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "T11 Kozí dráha",
+            "change": "Místo KŽC Doprava České dráhy s jednotkami Desiro (řada 642).",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "U8 Rybniště – Varnsdorf-pivovar Kocour",
+            "change": "Sezónní spoje místo Českých drah Die Länderbahn CZ. Ve všední dny mezi Děčínem a Varnsdorfem jezdí dál České dráhy.",
+            "src": [
+              "bilek"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Co se ruší nebo zkracuje",
+        "items": [
+          {
+            "what": "U7 Ústí nad Labem-Střekov – Děčín",
+            "change": "Pravidelné osobní vlaky na pravém břehu Labe končí. Autobusová linka 450 dostane ve všední dny tři páry spojů navíc.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "T6 Doupovská dráha",
+            "change": "Most přes Ohři v Kadani se zavírá. Vlaky (Railway Capital, o víkendech a svátcích 13. 3. – 7. 11. 2027) jezdí Žatec – Podbořany – Kadaňský Rohozec – Poláky, mezi Poláky a Kadaní autobus 415.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "T10 Lužickohorský rychlík",
+            "change": "Ústecký kraj ho už neobjednává. KŽC Doprava pojede jako Bezdězský rychlík jen Praha – Doksy.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "U4 / S4 do Prahy",
+            "change": "Přímé vlaky do Prahy budou kvůli rekonstrukci Masarykova nádraží zatím končit v Praze-Bubnech. Jezdí dál České dráhy (RegioPanter 640.2 v barvách PID).",
+            "src": [
+              "bilek"
+            ]
+          },
+          {
+            "what": "U14",
+            "change": "Omezení vybraných spojů.",
+            "src": [
+              "kraj-dec"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Přibývá",
+        "items": [
+          {
+            "what": "U1",
+            "change": "Nové nebo prodloužené ranní a večerní vlaky.",
+            "src": [
+              "kraj-dec"
+            ]
+          },
+          {
+            "what": "U3",
+            "change": "Teplice v Čechách – Litvínov ve všední dny každých 30 minut.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "U32, U51",
+            "change": "Víc spojů.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "U11",
+            "change": "Nový večerní spoj Litoměřice – Lovosice.",
+            "src": [
+              "kraj-dec"
+            ]
+          },
+          {
+            "what": "U12",
+            "change": "Posílený ranní vlak.",
+            "src": [
+              "kraj-dec"
+            ]
+          },
+          {
+            "what": "U28",
+            "change": "Nový školní spoj Mikulášovice – Rumburk.",
+            "src": [
+              "kraj-dec"
+            ]
+          },
+          {
+            "what": "T1 Kamenický motoráček",
+            "change": "Nově celoročně. Benešov nad Ploučnicí – Česká Kamenice o víkendech a svátcích od 13. 12. 2026, v létě (29. 5. – 3. 10. 2027) denně až do Kamenického Šenova.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          },
+          {
+            "what": "T7 Vejprtská horská dráha",
+            "change": "Zimní provoz 23. 12. 2026 – 3. 1. 2027, hlavní sezóna 27. 3. – 31. 10. 2027.",
+            "src": [
+              "kraj-dec",
+              "bilek"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kde zůstávají České dráhy",
+        "items": [
+          {
+            "what": "U2, U6, U8, U11, U28",
+            "change": "Dál České dráhy (U2 v úseku Chomutov – Klášterec nad Ohří). Na pravobřežní trati zůstává jen krátký úsek Mělník – Všetaty (S3) a v sezóně jeden pár vlaků Drážďany – Ústí nad Labem – Litoměřice město.",
+            "src": [
+              "bilek"
+            ]
+          },
+          {
+            "what": "R23 Ústí nad Labem – Mělník – Kolín",
+            "change": "Dál RegioJet (jednotky Sirius, smlouva do prosince 2029).",
+            "src": [
+              "bilek"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Nesjízdné úseky",
+        "items": [
+          {
+            "what": "Lovosice – Radejčín (U6)",
+            "change": "Od sesuvu v červnu 2013 jezdí autobusy. Správa železnic posunula začátek opravy nejdříve za rok 2032.",
+            "src": [
+              "bilek"
+            ]
+          },
+          {
+            "what": "Kozí dráha Krupka město – Jeníkov-Oldřichov",
+            "change": "Dál nesjízdné. Ministerstvo dopravy v květnu 2026 opravu do přípravy staveb nezařadilo.",
+            "src": [
+              "bilek"
+            ]
+          },
+          {
+            "what": "Kadaň – Poláky",
+            "change": "Most přes Ohři z roku 1902 se zavírá, Správa železnic od opravy ustoupila.",
+            "src": [
+              "bilek"
+            ]
+          },
+          {
+            "what": "Schöna – Bad Schandau",
+            "change": "Pondělní denní výluky do 14. 11. 2027 (U28 a část vlaků Ex5).",
+            "src": [
+              "bilek"
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
