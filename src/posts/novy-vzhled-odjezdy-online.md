@@ -3,8 +3,8 @@ title: "Nový vzhled odjezdy.online: odjezdová tabule místo Publii"
 date: "2026-11-21T20:00:00.000Z"
 categories: ["Info / Update"]
 author: "mxnticek"
-lead: "Web dostal nový kabát podle Odjezdy OS. Vyberte si LED tabuli BUSE, nebo LCD tablo PID, všechno je rychlejší a bez reklam."
-description: "Odjezdy.online mají nový vzhled podle odjezdových tabulí z Odjezdy OS: LED tabule BUSE nebo tablo PID, bez reklam a mnohem lehčí."
+lead: "Web dostal nový kabát podle Odjezdy OS. Vyberte si LED tabuli BUSE, nebo LCD tablo PID, všechno je rychlejší a lehčí."
+description: "Odjezdy.online mají nový vzhled podle odjezdových tabulí z Odjezdy OS: LED tabule BUSE nebo tablo PID, rychlejší a mnohem lehčí."
 permalink: "/novy-vzhled-odjezdy-online/"
 ---
 
@@ -26,7 +26,7 @@ Přepínač **Vzhled** najdete úplně dole na každé stránce. Volba se zapama
 - **Funguje to i na mobilu**: řádky se zalamují a klepnutí na příspěvek je vidět.
 - **Podporovatelé** jsou dole na každé stránce a jdou přímo z mého systému pro dary. Podpořit můžete přes Patreon, Ko-fi, PayPal nebo krypto.
 - **Projekty**: stará stránka donate.odjezdy.online byla 7 měsíců bez aktualizace, takže je nahradila stránka [Projekty](/projekty/) se všemi projekty a odkazy na podporu.
-- **Žádné reklamy ani sledování.** Web nepoužívá cookies ani analytiku. Víc v [zásadách ochrany osobních údajů](/zasady-ochrany-osobnich-udaju-odjezdyonline/).
+- **Žádná analytika.** Web sám nepoužívá cookies ani analytiku. Od 11. 12. 2026 na něm ale běží reklamy sítě Adcash, které mohou cookies ukládat. Víc v [zásadách ochrany osobních údajů](/zasady-ochrany-osobnich-udaju-odjezdyonline/).
 
 ## Lehčí a rychlejší
 

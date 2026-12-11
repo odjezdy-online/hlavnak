@@ -28,6 +28,6 @@ Aplikace Odjezdy Online a ostatní služby jedou na mém serveru. Pokuď chcete 
 
 ## 4\. Jak z toho vydělávám peníze?
 
-Nijak moc. AdSense a Ezoic stránku několikrát vyhodnotily jako "low value content", krypto reklamy od aads.com jsem s novým webem odstranil, takže tu teď nejsou žádné reklamy.
+Nijak moc. AdSense a Ezoic stránku několikrát vyhodnotily jako "low value content", krypto reklamy od aads.com jsem s novým webem odstranil. Od prosince 2026 tu běží reklamy sítě Adcash.
 
 Pokuď budete chtít přispět, můžete přes Patreon, Ko-fi, PayPal nebo krypto, všechno je na stránce [Projekty](/projekty/). Za všechno jsem vděčný, i za sdílení této stránky!

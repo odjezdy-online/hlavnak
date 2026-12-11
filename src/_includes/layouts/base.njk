@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% if site.thirdParty.adcashZone %}<script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
+<script type="text/javascript">aclib.runAutoTag({ zoneId: '{{ site.thirdParty.adcashZone }}' });</script>{% endif %}
 <title>{% if metaTitle or title %}{{ metaTitle or title }} - {% endif %}{{ site.name }}</title>
 <meta name="description" content="{{ description or lead or site.description }}">
 {% if robots %}<meta name="robots" content="{{ robots }}">
