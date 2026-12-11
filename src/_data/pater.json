@@ -1,7 +1,7 @@
 {
   "_comment": "Data for /elektricka-pater/. Every fact carries a source id from 'sources'; 'checked' is the date it was last confirmed. status: 'ok' = verified, 'wait' = waiting for an official answer, 'plan' = an older plan, not confirmed.",
   "start": "2026-12-13T00:00:00+01:00",
-  "checked": "8. 12. 2026",
+  "checked": "11. 12. 2026",
   "lines": [
     {
       "line": "U1",
@@ -31,18 +31,22 @@
     },
     {
       "line": "U51",
-      "route": "",
+      "route": "Ústí nad Labem – Most – Chomutov – Klášterec nad Ohří",
       "change": "Posílení spojů, nízkopodlažní vlaky.",
       "src": [
-        "kraj-dec"
+        "kraj-dec",
+        "bilek",
+        "sz-kjr"
       ]
     },
     {
       "line": "U54",
-      "route": "",
-      "change": "",
+      "route": "Děčín – Ústí nad Labem – Roudnice nad Labem – Hněvice",
+      "change": "RegioJet převezme jen vložené spoje. Další spoje dál jezdí České dráhy a některé RegioJet ÚK.",
       "src": [
-        "kraj-dec"
+        "kraj-dec",
+        "bilek",
+        "sz-kjr"
       ]
     }
   ],
@@ -76,10 +80,11 @@
       ]
     },
     {
-      "what": "U16",
-      "change": "Regionovy nahradí jednotky Pesa Elf.",
+      "what": "U16 Kadaň-Prunéřov – Kadaň",
+      "change": "Nově jezdí RegioJet ÚK (místo Českých drah), Regionovy nahradí jednotky Pesa Elf.",
       "src": [
-        "kraj-dec"
+        "kraj-dec",
+        "bilek"
       ]
     },
     {
@@ -184,7 +189,7 @@
   "faq": [
     {
       "q": "Odcházejí České dráhy z Ústeckého kraje?",
-      "a": "Ne. Končí na pěti linkách Elektrické páteře (U1, U3, U32, U51, U54). Na dalších regionálních linkách a s rychlíky jezdí dál."
+      "a": "Ne. Končí na linkách Elektrické páteře U1, U3, U32 a U51, na U54 jezdí dál část spojů. Zůstávají například na linkách U2, U6, U8, U11 a U28."
     },
     {
       "q": "Kdy přesně se to mění?",
@@ -233,6 +238,16 @@
       "title": "Registr smluv: smlouva na linky U5, U7, U13, dodatek č. 19",
       "url": "https://smlouvy.gov.cz/smlouva/40686182",
       "n": 4
+    },
+    "bilek": {
+      "title": "Michal Bílek, Železniční skořápky (Facebook, 11. 12. 2026): přehled změn jízdního řádu 2027 v Ústeckém kraji",
+      "url": "https://www.facebook.com/michal.bilek.9235/posts/pfbid02GhPNW85av3H2R3s9XEL2JbnSPD9dp4saBNqHYW5JtGsPd6EXq76cKK7xr69TQobBl",
+      "n": 5
+    },
+    "sz-kjr": {
+      "title": "Správa železnic: knižní jízdní řád 2027, tratě 090 a 130 (PDF v ZIP)",
+      "url": "https://www.spravazeleznic.cz/documents/50004227/196457881/KJR2027_SZ.zip/ba1c66a7-4d03-4303-9e9f-f22597cd81a3",
+      "n": 6
     }
   },
   "officeTable": [
