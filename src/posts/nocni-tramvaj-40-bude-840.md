@@ -30,11 +30,11 @@ Oznámení potvrzují i veřejná data jízdních řádů (CIS JŘ, soubor dopra
 - Litvínov 3:51 → Most
 - Most, Dopravní podnik 23:18 → Litvínov
 
-Jinde v kraji už některé noční a večerní linky s osmičkou začínají: v Teplicích 802 (Dubí), 803 (Osek) a 804 (Krupka), mezi Ústím, Chabařovicemi, Chlumcem a Krupkou linka 801.
+Jinde v kraji už noční linky s osmičkou začínají: v Teplicích 802 (Dubí), 803 (Osek) a 804 (Krupka), mezi Ústím, Chabařovicemi, Chlumcem a Krupkou linka 801. Ve všední dny jedou všechny jejich spoje v noci.
 
 **Teplice: noční 119 je od 13. 12. 819.** Teplický deník píše, že dosavadní noční linka 119 se přečísluje na 819, a data jízdních řádů to potvrzují: linka 585819 (Dopravní podnik – Nová Ves) platí od 13. 12. 2026 a má stejné první odjezdy jako stará 119. Všechny její spoje v běžné dny jedou večer (22:27 až 23:50) nebo před čtvrtou ráno. Změna ve spojích je jen jedna: ve všední dny se odjezdy ve 23:02 a 23:03 posouvají na 23:15 a 23:16, o víkendech a svátcích zůstávají. V době, kdy nejezdí běžné linky, tedy o Vánocích a na přelomu roku, zajišťuje dopravu právě 819.
 
-Ústí nad Labem má noční linky pod čísly 41, 42, 43 a 46 a jejich jízdní řády od 13. 12. zatím ve veřejných datech nejsou. Dopravní podnik města Ústí nad Labem k nim žádnou změnu zatím nezveřejnil, takže nevíme, jestli se budou přečíslovávat. Ani v dalších městech kraje jsem žádné nové číslo nočních linek nenašel. Oficiální seznam nočních linek, které se budou přečíslovávat, jsem také nenašel.
+Ústí nad Labem má noční linky pod čísly 41, 42, 43 a 46 a jejich jízdní řády od 13. 12. zatím ve veřejných datech nejsou. Dopravní podnik města Ústí nad Labem k nim žádnou změnu zatím nezveřejnil, takže nevíme, jestli se budou přečíslovávat. V Děčíně jezdí noční linky 232 (Želenice – Nebočady) a 233 (Chrochvice – Bynov). Jedou jen mezi půlnocí a pátou ranní a od 13. 12. mají nový jízdní řád, ale čísla jim zůstávají, žádné přečíslování tam v datech není. Ani v dalších městech kraje jsem žádné nové číslo nočních linek nenašel. Oficiální seznam nočních linek, které se budou přečíslovávat, jsem také nenašel.
 
 ## Další změny MHD v Mostě a Litvínově od 13. 12.
 
