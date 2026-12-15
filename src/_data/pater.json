@@ -53,7 +53,7 @@
   "offices": [
     {
       "status": "ok",
-      "text": "Pokladny RegioJetu na Elektrické páteři a jejich otevírací doba podle přílohy č. 2 smlouvy s Ústeckým krajem (ve znění dodatku č. 1 z 22. 10. 2026) jsou v tabulce níže. Časy jsou podle smlouvy orientační a mohou se lišit o ±15 minut podle jízdního řádu. O Vánocích a Novém roce je dopravce smí upravit a pokladnu výjimečně uzavřít, pokud ji nemůže obsadit.",
+      "text": "Pokladny RegioJetu na Elektrické páteři a jejich otevírací doba podle přílohy č. 2 smlouvy s Ústeckým krajem (ve znění dodatku č. 1 z 22. 10. 2026) jsou v tabulce níže. Pozor na Bílinu, viz poznámka níže. Časy jsou podle smlouvy orientační a mohou se lišit o ±15 minut podle jízdního řádu. O Vánocích a Novém roce je dopravce smí upravit a pokladnu výjimečně uzavřít, pokud ji nemůže obsadit.",
       "src": [
         "rs-pater-d1"
       ]
@@ -61,6 +61,13 @@
     {
       "status": "ok",
       "text": "Na pokladnách má jít koupit celý sortiment jízdenek podle smluvních tarifů (DÚK), vystavit průkaz na slevu, nabít elektronickou peněženku Dopravní karty DÚK, vyhledat spojení po ČR a Evropě a získat potvrzení o zpoždění. Platit jde hotově v Kč i eurech, kartou nebo z Dopravní karty DÚK. Čekárna má být otevřená aspoň po dobu otevření pokladny.",
+      "src": [
+        "rs-pater-d1"
+      ]
+    },
+    {
+      "status": "wait",
+      "text": "Bílina: smlouva ji uvádí mezi prodejními místy (jedna přepážka, v tabulce níže). Pokladna Českých drah ve stanici je ale od změny jízdního řádu zavřená, kontrolovali jsme to 13. 12. 2026, a prodejní místo RegioJetu tam zatím není. Zákaznická linka RegioJetu nám 15. 12. řekla, že na této lince prodejní místo ani kiosk nemají, nebyla si ale jistá a mluvila přitom o jiné lince (R9). Potvrzení od dopravce ani od kraje zatím nemáme.",
       "src": [
         "rs-pater-d1"
       ]
@@ -165,7 +172,7 @@
   },
   "officeTable": [
     {
-      "station": "Bílina",
+      "station": "Bílina (viz poznámka výše)",
       "counters": 1,
       "wd": "05:00–20:40",
       "sa": "06:05–20:40",
