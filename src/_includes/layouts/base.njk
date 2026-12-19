@@ -25,8 +25,6 @@ if(document.documentElement.dataset.look==='buse'){['{{ '/assets/fonts/buse-smal
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="{{ site.name }}" href="/feed.json">
 {% if site.thirdParty.seznamVerification %}<meta name="seznam-wmt" content="{{ site.thirdParty.seznamVerification }}">{% endif %}
-{% if site.thirdParty.googleAnalytics %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.thirdParty.googleAnalytics }}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.thirdParty.googleAnalytics }}');</script>{% endif %}
 {% if site.thirdParty.adsenseClient %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.thirdParty.adsenseClient }}" crossorigin="anonymous"></script>{% endif %}
 </head>
 <body>
@@ -63,7 +61,7 @@ if(document.documentElement.dataset.look==='buse'){['{{ '/assets/fonts/buse-smal
       <button type="button" data-switch="buse" aria-pressed="true">BUSE</button>
       <button type="button" data-switch="pid" aria-pressed="false">PID tablo</button>
     </div>
-    <ul class="foot-nav">{% for item in site.footerNav %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}{% if site.thirdParty.adcashZone %}<li><button type="button" class="linkbtn" data-consent-open>Nastavení reklam</button></li>{% endif %}</ul>
+    <ul class="foot-nav">{% for item in site.footerNav %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}{% if site.thirdParty.adcashZone or site.thirdParty.googleAnalytics %}<li><button type="button" class="linkbtn" data-consent-open>Cookies a reklamy</button></li>{% endif %}</ul>
     <div class="ticker" aria-hidden="true"><span>{{ site.ticker }} · </span><span>{{ site.ticker }} · </span></div>
   </footer>
 </div>
@@ -73,6 +71,6 @@ if(document.documentElement.dataset.look==='buse'){['{{ '/assets/fonts/buse-smal
   <form method="dialog"><button>Zavřít</button></form>
 </dialog>
 <script src="{{ '/assets/js/site.js' | v }}" defer></script>
-{% if site.thirdParty.adcashZone %}<script src="{{ '/assets/js/consent.js' | v }}" data-adcash="{{ site.thirdParty.adcashZone }}" defer></script>{% endif %}
+{% if site.thirdParty.adcashZone or site.thirdParty.googleAnalytics %}<script src="{{ '/assets/js/consent.js' | v }}"{% if site.thirdParty.adcashZone %} data-adcash="{{ site.thirdParty.adcashZone }}"{% endif %}{% if site.thirdParty.googleAnalytics %} data-ga="{{ site.thirdParty.googleAnalytics }}"{% endif %} defer></script>{% endif %}
 </body>
 </html>

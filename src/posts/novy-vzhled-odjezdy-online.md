@@ -26,7 +26,7 @@ Přepínač **Vzhled** najdete úplně dole na každé stránce. Volba se zapama
 - **Funguje to i na mobilu**: řádky se zalamují a klepnutí na příspěvek je vidět.
 - **Podporovatelé** jsou dole na každé stránce a jdou přímo z mého systému pro dary. Podpořit můžete přes Patreon, Ko-fi, PayPal nebo krypto.
 - **Projekty**: stará stránka donate.odjezdy.online byla 7 měsíců bez aktualizace, takže je nahradila stránka [Projekty](/projekty/) se všemi projekty a odkazy na podporu.
-- **Žádná analytika.** Web sám nepoužívá cookies ani analytiku. Od 11. 12. 2026 se na něm po vašem souhlasu zobrazují reklamy sítě Adcash, které mohou cookies ukládat. Víc v [zásadách ochrany osobních údajů](/zasady-ochrany-osobnich-udaju-odjezdyonline/).
+- **Bez souhlasu nic.** Web sám nepoužívá cookies. Od 11. 12. 2026 se na něm po vašem souhlasu zobrazují reklamy sítě Adcash a od 19. 12. 2026 se po vašem souhlasu měří návštěvnost přes Google Analytics. Obojí mohou ukládat cookies a každé povolíte zvlášť. Víc v [zásadách ochrany osobních údajů](/zasady-ochrany-osobnich-udaju-odjezdyonline/).
 
 ## Lehčí a rychlejší
 

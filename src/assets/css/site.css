@@ -491,3 +491,5 @@ html[data-look="pid"] { background: #000; color-scheme: dark; }
 /* brand: the "Tabule" icon alone, in both looks */
 .brand img { display: block; width: 57px; height: 57px; }
 [data-look="pid"] .brand img { width: 40px; height: 40px; }
+.consent-opt { display: flex; gap: 10px; align-items: flex-start; flex: 1 1 100%; cursor: pointer; }
+.consent-opt input { margin-top: 4px; width: 20px; height: 20px; flex: none; accent-color: currentColor; }

@@ -16,24 +16,26 @@ Od 11. 12. 2026 může web zobrazovat reklamy sítě Adcash. Provoz webu a serve
 
 ## Nic se nenačte bez vašeho souhlasu
 
-Při první návštěvě se dole objeví lišta se dvěma tlačítky:
+Při první návštěvě se dole objeví lišta se dvěma políčky: **Reklamy** (Adcash) a **Měření návštěvnosti** (Google Analytics, přidáno 19. 12. 2026). Každé povolíte zvlášť a pod nimi jsou tři stejně velká tlačítka:
 
-- **Přijmout reklamy**: načte se skript Adcash a zobrazí se reklamy.
-- **Odmítnout**: nenačte se nic, žádná reklamní síť se s vaším prohlížečem vůbec nespojí. Platí to i příště.
+- **Přijmout vše**: načtou se oba skripty.
+- **Uložit výběr**: načte se jen to, co máte zaškrtnuté.
+- **Odmítnout vše**: nenačte se nic, žádná třetí strana se s vaším prohlížečem nespojí. Platí to i příště.
 
-Obě tlačítka jsou stejně velká a stejně vidět. Dokud nevyberete, reklamy se nenačítají.
+Dokud nevyberete, nenačítá se ani jedno.
 
 ## Jak souhlas změnit
 
-Úplně dole na každé stránce je odkaz **Nastavení reklam**. Po kliknutí se lišta zobrazí znovu a můžete volbu otočit. Když souhlas odvoláte, reklamy se přestanou načítat. Cookies, které už Adcash stihl uložit, ale smaže jen váš prohlížeč, v jeho nastavení u odjezdy.online a acscdn.com.
+Úplně dole na každé stránce je odkaz **Cookies a reklamy**. Po kliknutí se lišta zobrazí znovu a můžete volbu otočit. Když souhlas odvoláte, stránka se znovu načte a skripty se přestanou načítat. Cookies Google Analytics se přitom pokusí smazat. Cookies, které už Adcash stihl uložit, ale smaže jen váš prohlížeč, v jeho nastavení u odjezdy.online a acscdn.com.
 
 ## Co web ukládá
 
-- **Web sám cookies nepoužívá** a nemá žádnou analytiku.
-- V prohlížeči (localStorage) si pamatuje dvě věci: jaký vzhled jste si vybrali (BUSE, nebo PID tablo) a jak jste se rozhodli u reklam. Nikam se neodesílají.
-- Cookies ukládá jen Adcash, a to až po tom, co reklamy přijmete.
+- **Web sám cookies nepoužívá.**
+- V prohlížeči (localStorage) si pamatuje tři věci: jaký vzhled jste si vybrali (BUSE, nebo PID tablo) a jak jste se rozhodli u reklam a u měření návštěvnosti. Nikam se neodesílají.
+- Cookies ukládá jen Adcash a Google Analytics, a to až po tom, co je povolíte.
+- Analytika mi říká, kolik lidí web čte a které články, nic víc. Proti ní můžete použít i blokovač.
 
-Podrobnosti jsou v [zásadách ochrany osobních údajů](/zasady-ochrany-osobnich-udaju-odjezdyonline/), které jsem kvůli tomu upravil. Co přesně Adcash sbírá, najdete v [jeho vlastních zásadách](https://adcash.com/legal/).
+Podrobnosti jsou v [zásadách ochrany osobních údajů](/zasady-ochrany-osobnich-udaju-odjezdyonline/), které jsem kvůli tomu upravil. Co přesně Adcash sbírá, najdete v [jeho vlastních zásadách](https://adcash.com/legal/), u Google v [jeho zásadách](https://policies.google.com/privacy).
 
 ## Pokud vám to vadí
 
