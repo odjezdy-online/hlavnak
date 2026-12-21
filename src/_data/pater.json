@@ -1,7 +1,7 @@
 {
   "_comment": "Data for /elektricka-pater/. Every fact carries a source id from 'sources'; 'checked' is the date it was last confirmed. status: 'ok' = verified, 'wait' = waiting for an official answer, 'plan' = an older plan, not confirmed.",
   "start": "2026-12-13T00:00:00+01:00",
-  "checked": "11. 12. 2026",
+  "checked": "20. 12. 2026",
   "lines": [
     {
       "line": "U1",
@@ -67,9 +67,17 @@
     },
     {
       "status": "wait",
-      "text": "Bílina: smlouva ji uvádí mezi prodejními místy (jedna přepážka, v tabulce níže). Pokladna Českých drah ve stanici je ale od změny jízdního řádu zavřená, kontrolovali jsme to 13. 12. 2026, a prodejní místo RegioJetu tam zatím není. Zákaznická linka RegioJetu nám 15. 12. řekla, že na této lince prodejní místo ani kiosk nemají, nebyla si ale jistá a mluvila přitom o jiné lince (R9). Dotaz jsme 15. 12. 2026 poslali Ústeckému kraji jako objednateli. Odpověď od kraje ani od dopravce zatím nemáme.",
+      "text": "Bílina: smlouva ji uvádí mezi prodejními místy RegioJetu (jedna přepážka, hodiny v tabulce níže), RegioJet tam ale vlastní prodejní místo neotevřel, jízdenky DÚK ale koupíte jinde. Pokladna Českých drah je od změny jízdního řádu zavřená, kontrolovali jsme to 13. 12. 2026. Zákaznická linka RegioJetu nám 15. 12. řekla, že na této lince prodejní místo ani kiosk nemají, nebyla si ale jistá a mluvila přitom o jiné lince (R9). Ve výpravní budově ale funguje Informační kancelář Dopravní společnosti Ústeckého kraje, p. o. (DSÚK), která prodává jízdenky DÚK (tedy tarif, podle kterého se jezdí i ve vlacích RegioJetu na Elektrické páteři), čipové karty, ověřuje slevy a vyřizuje reklamace. Podle cedule na okně, kterou jsme si 20. 12. 2026 přečetli na místě, má otevřeno v pracovních dnech 5:00–11:30 a 12:00–17:30, o víkendu 6:30–11:30 a 12:00–17:30. Smlouva počítá s pokladnou do 20:40, večer je tedy bez obsluhované pokladny asi tři hodiny. Aplikace DÚKapka u DSÚK ještě uvádí starší hodiny (jen pracovní dny do 16:00). České dráhy tam podle aplikace a našeho zjištění mají už jen automat na jízdenky. Dotaz jsme 15. 12. 2026 poslali Ústeckému kraji jako objednateli. Odpověď od kraje ani od dopravce zatím nemáme.",
       "src": [
         "rs-pater-d1"
+      ]
+    },
+    {
+      "status": "ok",
+      "text": "Litvínov a Most: Dopravní podnik měst Mostu a Litvínova (DPmML) otevřel od 18. 12. 2026 informační kancelář v budově vlakového nádraží v Litvínově (pondělí až pátek 6:00–18:00, sobota 6:00–11:30, neděle zavřeno). Je i oficiálním kontaktním místem DÚK: čipové karty, dobíjení karty, reklamace, papírové jízdenky. V Mostě provozuje DPmML kancelář v budově Českých drah (každý den 6:00–18:00). Podle našeho zjištění tyto kanceláře nahrazují pokladny Českých drah, které v Ústeckém kraji skončily. DPmML to na svém webu takto neuvádí.",
+      "src": [
+        "dpmost-litvinov",
+        "dpmost-kancelare"
       ]
     },
     {
@@ -168,6 +176,16 @@
       "title": "Správa železnic: knižní jízdní řád 2027, tratě 090 a 130 (PDF v ZIP)",
       "url": "https://www.spravazeleznic.cz/documents/50004227/196457881/KJR2027_SZ.zip/ba1c66a7-4d03-4303-9e9f-f22597cd81a3",
       "n": 6
+    },
+    "dpmost-litvinov": {
+      "title": "DPmML: Nová informační kancelář v budově litvínovského nádraží (17. 12. 2026)",
+      "url": "https://www.dpmost.cz/tz2026073",
+      "n": 7
+    },
+    "dpmost-kancelare": {
+      "title": "DPmML: Informační kanceláře (provozní doby a služby)",
+      "url": "https://www.dpmost.cz/infkanc",
+      "n": 8
     }
   },
   "officeTable": [
