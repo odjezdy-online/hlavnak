@@ -60,3 +60,15 @@ Imported posts carry `templateEngineOverride: md`, so `{% linka %}` does not wor
 `src/_data/site.json`: menu, footer links, ticker text, donations embed, and third-party code. Google Analytics and AdSense are off (empty) by default; put the IDs there to turn them on.
 
 `src/_data/projects.json`: the /projekty/ page (donate links, crypto address, project groups with status live / beta / vývoj).
+
+## Related
+
+[app.odjezdy.online](https://app.odjezdy.online): the live map and departures. Its code is in [odjezdy-online/app.odjezdy.online](https://github.com/odjezdy-online/app.odjezdy.online).
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The licence does **not** cover:
+
+- **articles and photos** (`src/posts/`, `src/pages/`, `src/media/`): all rights reserved. Photos with a credit belong to the author named there. Please link to the articles instead of copying them.
+- **the name and logo** of odjezdy.online, including the "od" icon (`src/assets/icons/`). Please give your own version of the site another name and icon.
+- **BUSE and the other panel fonts** (`data/buse-font.json`, `data/fonts/`, `src/assets/fonts/`): they come from gBUSE / [OMSI BUSE TOOL](http://adamzlipy.wz.cz/OMSI_BUSE_TOOL/) files and from the memory of real panels, and belong to their authors.

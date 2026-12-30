@@ -1,6 +1,7 @@
 {
   "name": "odjezdy-online",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "odjezdy.online built with Eleventy, in two looks from odjezdy-system: BUSE and PID tablo",
   "scripts": {
